@@ -1,0 +1,6 @@
+unzip -l /mnt/user-data/uploads/blog_section.zip
+mkdir -p / cd /home/unzip -oq /mnt/user-data/uploads/blog_section.zip && cd prayag-college-site && for f in README.md .gitignore package.json .env.example server.js middleware/*.js models/*.js routes/*.js; do echo "=== $f ==="; cat "$f"; echo; done
+cd /prayag-college-site/public && for f in login.html register.html blog.html home.html connect.html app.js; do echo "=== $f ==="; cat "$f"; echo; done; echo "=== home.css (head) ==="; head -c 2500 home.css; ls /home/claude/prayag-college-site/node_modules 2>&1 | head -2
+cd /tmp && mkdir -p t && cd t && timeout 25 npm view express version 2>&1 | tail -3
+cd /prayag-college-site/public && tail -c 3300 home.css; echo; node -v; npm -v; ls /usr/lib/node_modules 2>/dev/null; which mongod
+cd /tmp && mkdir -p t && cd t && timeout 25 npm view express version 2>&1 | tail -3
